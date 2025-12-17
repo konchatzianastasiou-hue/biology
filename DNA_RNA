@@ -1,0 +1,3 @@
+dna=input().upper()
+rna=dna.replace("T","U")
+print(rna)
