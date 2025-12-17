@@ -1,0 +1,11 @@
+import matplotlib.pyplot as plt
+
+N0=float(input())
+r=float(input())
+K=float(input())
+t=range(100)
+N=[]
+for i in t:
+    N.append(K/(1+((K-N0)/N0)*pow(2.71828,-r*i)))
+plt.plot(t,N)
+plt.show()
