@@ -1,0 +1,7 @@
+import math
+
+N0=float(input())
+r=float(input())
+t=float(input())
+Nt=N0*math.exp(r*t)
+print(Nt)
